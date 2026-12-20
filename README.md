@@ -1,8 +1,8 @@
 # 2027 运营客服校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），共 60 个，每天自动更新。
+最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），共 59 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_operations_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,7 +50,7 @@
 
 ## 目录
 
-- [客服](#客服)（39）
+- [客服](#客服)（38）
 - [运营](#运营)（21）
 
 ## 客服
@@ -70,7 +70,6 @@
 | 泰康 | 之家-赣园-生活管家【2027届】 | 南昌 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1201171.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 中外运集装箱运输 | 单证客服(J10261) | — | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 泰康 | 养老-河南-投诉岗(J91136) | 郑州 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1196670.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
-| 黄山中铁轨道旅游开发 | 客运组织服务工程师 | 黄山 | 2026-12-05 | — | [投递](https://jinliqiuzhi.com/jobs/1195920.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 中国平安 | 服务督导岗 | 深圳 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193041.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 环世物流集团 | 履约客服(J11030) | 上海 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193716.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 好未来集团 | 厚读-基地客服专员 | 西安 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1189751.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
