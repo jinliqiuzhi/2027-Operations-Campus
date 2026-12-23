@@ -1,7 +1,60 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1220627,
+      "title": "跨境电商运营",
+      "company": "浙江丝棠科技集团有限公司",
+      "brand": "浙江丝棠科技集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2SgbNy4m4jbG1WnfM8cCoMM.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232528086967519367",
+      "status": "open",
+      "cities": [
+        "绍兴"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "绍兴"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "客服/运营",
+      "subcategory": "运营",
+      "category_l3": "亚马逊运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "市场营销",
+        "电子商务"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业不限，国际贸易、电子商务、市场营销或理工科专业优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "英语六级以上",
+        "数据分析能力"
+      ],
+      "posted_at": "2026-12-22T03:18:50",
+      "first_seen_at": "2026-12-22T20:19:18.657750",
+      "last_seen_at": "2026-12-22T20:22:14.014145"
+    },
     {
       "id": 1217570,
       "title": "2027届储备区域经理管培生(base西安)",
@@ -51,14 +104,14 @@
       "skills": [],
       "posted_at": "2026-12-20T17:57:47.135000",
       "first_seen_at": "2026-12-21T19:18:33.505782",
-      "last_seen_at": "2026-12-21T19:19:46.174675"
+      "last_seen_at": "2026-12-22T19:16:29.961657"
     },
     {
       "id": 1215690,
       "title": "售后管培生（充电桩）",
       "company": "盈峰环境",
       "brand": "盈峰环境",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2GVAUHNqF8z14Wh6h47qrKI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bQec03LNvFZ3dWtm9H3e24.png",
       "company_tags": [
         "listed"
       ],
@@ -93,7 +146,7 @@
       "skills": [],
       "posted_at": "2026-12-18T01:18:17",
       "first_seen_at": "2026-12-18T19:43:18.763803",
-      "last_seen_at": "2026-12-21T19:43:31.005668"
+      "last_seen_at": "2026-12-22T19:41:23.832591"
     },
     {
       "id": 1215498,
@@ -145,7 +198,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:24:40.495434",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1215415,
@@ -198,14 +251,14 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:22:16.118167",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1214708,
       "title": "0271EV-网格座席",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -249,14 +302,14 @@
       ],
       "posted_at": "2026-12-17T02:01:50",
       "first_seen_at": "2026-12-17T20:56:20.353850",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1212226,
       "title": "2027级管理培训生（消费者权益保护类）",
       "company": "民生人寿保险股份有限公司",
       "brand": "民生人寿保险",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2l9z1c3DCBRB3sBV2E1zqYXE.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4eNhNG3MrVvR3fjCg54lZdMk.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231675737051039013",
       "status": "open",
@@ -307,7 +360,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1210820,
@@ -363,14 +416,14 @@
       ],
       "posted_at": "2026-12-15T09:04:33",
       "first_seen_at": "2026-12-15T21:56:23.872716",
-      "last_seen_at": "2026-12-21T21:59:03.619909"
+      "last_seen_at": "2026-12-22T21:59:31.268885"
     },
     {
       "id": 1212140,
       "title": "2027年度中国联合航空有限公司客运服务校园招聘",
       "company": "中国联合航空有限公司",
       "brand": "中国联合航空",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19qIFichhGK2FTKgd305OaF.png",
       "company_tags": [
         "soe",
         "listed"
@@ -417,7 +470,7 @@
       ],
       "posted_at": "2026-12-14T22:45:22.590000",
       "first_seen_at": "2026-12-16T20:30:20.658194",
-      "last_seen_at": "2026-12-21T20:26:22.871382"
+      "last_seen_at": "2026-12-22T20:34:22.608258"
     },
     {
       "id": 1207305,
@@ -472,7 +525,7 @@
       ],
       "posted_at": "2026-12-14T06:23:20",
       "first_seen_at": "2026-12-14T20:12:28.252916",
-      "last_seen_at": "2026-12-21T20:10:24.356944"
+      "last_seen_at": "2026-12-22T20:07:53.136171"
     },
     {
       "id": 1208264,
@@ -524,14 +577,14 @@
       "skills": [],
       "posted_at": "2026-12-14T01:47:32",
       "first_seen_at": "2026-12-14T21:44:20.592141",
-      "last_seen_at": "2026-12-21T21:48:22.737758"
+      "last_seen_at": "2026-12-22T21:42:22.644368"
     },
     {
       "id": 1201854,
       "title": "售中客服岗（2027届校招）",
       "company": "广东好太太集团",
       "brand": "广东好太太集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ztPef4bBci21nLF8B4ghLWL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4kyywT14QKVh1oPXg71JWTsm.png",
       "company_tags": [
         "listed"
       ],
@@ -579,14 +632,14 @@
       ],
       "posted_at": "2026-12-10T12:46:47",
       "first_seen_at": "2026-12-10T19:24:55.612084",
-      "last_seen_at": "2026-12-21T19:28:36.347335"
+      "last_seen_at": "2026-12-22T19:18:46.935839"
     },
     {
       "id": 1201855,
       "title": "售前客服岗（2027校招）",
       "company": "广东好太太集团",
       "brand": "广东好太太集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ztPef4bBci21nLF8B4ghLWL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4kyywT14QKVh1oPXg71JWTsm.png",
       "company_tags": [
         "listed"
       ],
@@ -633,7 +686,7 @@
       "skills": [],
       "posted_at": "2026-12-10T12:25:02",
       "first_seen_at": "2026-12-10T19:24:55.612084",
-      "last_seen_at": "2026-12-21T19:28:36.347335"
+      "last_seen_at": "2026-12-22T19:18:46.935839"
     },
     {
       "id": 1203273,
@@ -685,7 +738,7 @@
       ],
       "posted_at": "2026-12-10T09:02:26",
       "first_seen_at": "2026-12-11T05:31:54.721906",
-      "last_seen_at": "2026-12-21T21:20:27.650305"
+      "last_seen_at": "2026-12-22T21:13:50.803093"
     },
     {
       "id": 1202843,
@@ -766,7 +819,7 @@
       ],
       "posted_at": "2026-12-10T06:16:49",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1202855,
@@ -811,7 +864,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1201426,
@@ -867,7 +920,7 @@
       ],
       "posted_at": "2026-12-09T05:42:06",
       "first_seen_at": "2026-12-09T22:08:02.172946",
-      "last_seen_at": "2026-12-21T21:24:48.846535"
+      "last_seen_at": "2026-12-22T21:18:38.498080"
     },
     {
       "id": 1201171,
@@ -922,7 +975,7 @@
       ],
       "posted_at": "2026-12-09T01:33:29",
       "first_seen_at": "2026-12-09T21:32:07.613828",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
+      "last_seen_at": "2026-12-22T21:10:48.353618"
     },
     {
       "id": 1195899,
@@ -966,7 +1019,7 @@
       ],
       "posted_at": "2026-12-07T07:46:15",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1196670,
@@ -1018,14 +1071,14 @@
       ],
       "posted_at": "2026-12-07T00:46:27",
       "first_seen_at": "2026-12-08T19:18:05.309283",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
+      "last_seen_at": "2026-12-22T21:10:48.353618"
     },
     {
       "id": 1193041,
       "title": "服务督导岗",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -1080,14 +1133,14 @@
       ],
       "posted_at": "2026-12-04T10:05:04",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1193716,
       "title": "履约客服(J11030)",
       "company": "环世物流集团",
       "brand": "环世物流集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kuZln3JPFZO2hWSQ31cfcun.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4zELrk39UwrM1icm2q1orvxQ.png",
       "company_tags": [
         "unicorn",
         "foreign"
@@ -1139,14 +1192,14 @@
       ],
       "posted_at": "2026-12-04T08:59:06",
       "first_seen_at": "2026-12-04T22:10:44.981694",
-      "last_seen_at": "2026-12-21T22:38:22.901433"
+      "last_seen_at": "2026-12-22T22:36:34.060288"
     },
     {
       "id": 1191764,
       "title": "伊利2027届校招-电商培训生（成人营养品杭州）",
       "company": "伊利股份",
       "brand": "伊利",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oaTDL4wmGeA3ZbQYz1OxUR.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3V7JM74tVwx4KrpFo21n9cn.png",
       "company_tags": [
         "listed"
       ],
@@ -1200,14 +1253,14 @@
       ],
       "posted_at": "2026-12-04T08:54:47",
       "first_seen_at": "2026-12-04T19:04:52.071698",
-      "last_seen_at": "2026-12-21T19:01:06.843255"
+      "last_seen_at": "2026-12-22T19:01:09.453067"
     },
     {
       "id": 1191765,
       "title": "伊利2027届校招-电商培训生（成人营养品北京）",
       "company": "伊利股份",
       "brand": "伊利",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oaTDL4wmGeA3ZbQYz1OxUR.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3V7JM74tVwx4KrpFo21n9cn.png",
       "company_tags": [
         "listed"
       ],
@@ -1261,14 +1314,14 @@
       ],
       "posted_at": "2026-12-04T08:46:34",
       "first_seen_at": "2026-12-04T19:04:52.071698",
-      "last_seen_at": "2026-12-21T19:01:06.843255"
+      "last_seen_at": "2026-12-22T19:01:09.453067"
     },
     {
       "id": 1189751,
       "title": "厚读-基地客服专员",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -1322,7 +1375,7 @@
       "title": "客户服务专业岗",
       "company": "中旅免税-乌鲁木齐市中免免税品有限责任公司",
       "brand": "中国旅游集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/UJx2O4u97RpkAdSI4BwyWx.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3YuTLb1YauLf4EP6Aw1E41C7.png",
       "company_tags": [
         "listed"
       ],
@@ -1372,14 +1425,14 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1186551,
       "title": "【27届校招】海外售后技术培训生",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1434,14 +1487,14 @@
       ],
       "posted_at": "2026-12-03T04:14:52.959000",
       "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-21T19:36:24.029797"
+      "last_seen_at": "2026-12-22T19:36:20.769820"
     },
     {
       "id": 1197403,
       "title": "【27届校招】海外投诉舆情管理培训生",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1503,14 +1556,14 @@
       ],
       "posted_at": "2026-12-02T21:33:28.056000",
       "first_seen_at": "2026-12-08T19:50:51.993559",
-      "last_seen_at": "2026-12-21T19:36:24.029797"
+      "last_seen_at": "2026-12-22T19:36:20.769820"
     },
     {
       "id": 1197399,
       "title": "【27届校招】海外投诉舆情管理培训生",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1566,7 +1619,7 @@
       ],
       "posted_at": "2026-12-02T21:33:28.056000",
       "first_seen_at": "2026-12-08T19:50:36.416530",
-      "last_seen_at": "2026-12-21T19:36:02.787849"
+      "last_seen_at": "2026-12-22T19:35:59.953670"
     },
     {
       "id": 1185436,
@@ -1618,14 +1671,14 @@
       "skills": [],
       "posted_at": "2026-12-02T18:51:45.511000",
       "first_seen_at": "2026-12-03T16:24:11.896017",
-      "last_seen_at": "2026-12-21T19:18:28.413557"
+      "last_seen_at": "2026-12-22T19:16:24.713283"
     },
     {
       "id": 1187752,
       "title": "国际贸易培训生（法语）(J12220)",
       "company": "飞速创新",
       "brand": "飞速创新",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44eZQY477CeO40onlZ2P6o2c.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wEtTw27wUA92Cvvtl39QQ04.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1682,14 +1735,14 @@
       ],
       "posted_at": "2026-12-02T09:03:29",
       "first_seen_at": "2026-12-03T17:48:30.835322",
-      "last_seen_at": "2026-12-21T21:06:52.159702"
+      "last_seen_at": "2026-12-22T21:16:52.792659"
     },
     {
       "id": 1189713,
       "title": "1对1班主任",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -1733,7 +1786,7 @@
       "title": "【27届校招】亚太售后培训生",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1788,14 +1841,14 @@
       ],
       "posted_at": "2026-12-01T01:50:36.993000",
       "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-21T19:36:24.029797"
+      "last_seen_at": "2026-12-22T19:36:20.769820"
     },
     {
       "id": 1186541,
       "title": "【27届校招】亚太售后培训生",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1849,7 +1902,7 @@
       ],
       "posted_at": "2026-12-01T01:50:36.993000",
       "first_seen_at": "2026-12-03T16:50:58.517172",
-      "last_seen_at": "2026-12-21T19:36:02.787849"
+      "last_seen_at": "2026-12-22T19:35:59.953670"
     },
     {
       "id": 1185808,
@@ -1906,14 +1959,14 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1187188,
       "title": "盒马星管培生（线上运营方向）",
       "company": "阿里巴巴",
       "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1963,14 +2016,14 @@
       ],
       "posted_at": "2026-11-30T17:45:55",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-21T19:54:58.338691"
+      "last_seen_at": "2026-12-22T19:46:44.663165"
     },
     {
       "id": 1187190,
       "title": "盒马星管培生（品类营销方向）",
       "company": "阿里巴巴",
       "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2026,7 +2079,7 @@
       ],
       "posted_at": "2026-11-30T17:45:50",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-21T19:54:58.338691"
+      "last_seen_at": "2026-12-22T19:46:44.663165"
     },
     {
       "id": 1178903,
@@ -2079,14 +2132,14 @@
       ],
       "posted_at": "2026-11-27T16:44:58",
       "first_seen_at": "2026-11-27T22:00:11.235972",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
+      "last_seen_at": "2026-12-22T21:10:48.353618"
     },
     {
       "id": 1201101,
       "title": "本科-电商平台运营-00161070",
       "company": "思特奇",
       "brand": "思特奇",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3h44Ja1WgYOqVjsf9MLtkX.png",
       "company_tags": [
         "listed"
       ],
@@ -2137,7 +2190,7 @@
       ],
       "posted_at": "2026-11-27T01:27:56",
       "first_seen_at": "2026-12-09T21:24:57.568133",
-      "last_seen_at": "2026-12-21T20:46:59.303624"
+      "last_seen_at": "2026-12-22T20:38:41.937318"
     },
     {
       "id": 1173729,
@@ -2188,7 +2241,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1171369,
@@ -2238,7 +2291,7 @@
       ],
       "posted_at": "2026-11-25T14:25:54",
       "first_seen_at": "2026-11-25T19:37:22.906413",
-      "last_seen_at": "2026-12-21T21:06:22.679955"
+      "last_seen_at": "2026-12-22T21:08:28.709759"
     },
     {
       "id": 1173013,
@@ -2295,14 +2348,14 @@
       ],
       "posted_at": "2026-11-25T13:44:08",
       "first_seen_at": "2026-11-25T21:37:27.121513",
-      "last_seen_at": "2026-12-21T20:34:22.806025"
+      "last_seen_at": "2026-12-22T20:28:35.991552"
     },
     {
       "id": 1172158,
       "title": "运营专员",
       "company": "中免日上互联科技有限公司",
       "brand": "中免日上互联科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
       "company_tags": [
         "listed"
       ],
@@ -2353,14 +2406,14 @@
       ],
       "posted_at": "2026-11-25T11:11:11",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1170377,
       "title": "27应届-商户/客服服务管理培训生",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2406,7 +2459,7 @@
       "skills": [],
       "posted_at": "2026-11-25T03:09:12",
       "first_seen_at": "2026-11-25T19:02:54.888945",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1169546,
@@ -2463,7 +2516,7 @@
       ],
       "posted_at": "2026-11-24T17:52:49",
       "first_seen_at": "2026-11-24T22:24:58.991303",
-      "last_seen_at": "2026-12-21T21:26:32.640953"
+      "last_seen_at": "2026-12-22T21:28:31.944791"
     },
     {
       "id": 1169547,
@@ -2514,7 +2567,7 @@
       "skills": [],
       "posted_at": "2026-11-24T17:46:34",
       "first_seen_at": "2026-11-24T22:24:58.991303",
-      "last_seen_at": "2026-12-21T21:26:32.640953"
+      "last_seen_at": "2026-12-22T21:28:31.944791"
     },
     {
       "id": 1169551,
@@ -2565,7 +2618,7 @@
       "skills": [],
       "posted_at": "2026-11-24T17:38:08",
       "first_seen_at": "2026-11-24T22:24:58.991303",
-      "last_seen_at": "2026-12-21T21:26:32.640953"
+      "last_seen_at": "2026-12-22T21:28:31.944791"
     },
     {
       "id": 1169552,
@@ -2616,7 +2669,7 @@
       "skills": [],
       "posted_at": "2026-11-24T17:29:14",
       "first_seen_at": "2026-11-24T22:24:58.991303",
-      "last_seen_at": "2026-12-21T21:26:32.640953"
+      "last_seen_at": "2026-12-22T21:28:31.944791"
     },
     {
       "id": 1169556,
@@ -2667,7 +2720,7 @@
       "skills": [],
       "posted_at": "2026-11-24T17:19:59",
       "first_seen_at": "2026-11-24T22:24:58.991303",
-      "last_seen_at": "2026-12-21T21:26:32.640953"
+      "last_seen_at": "2026-12-22T21:28:31.944791"
     },
     {
       "id": 1203274,
@@ -2718,7 +2771,7 @@
       ],
       "posted_at": "2026-11-24T10:00:20",
       "first_seen_at": "2026-12-11T05:31:54.721906",
-      "last_seen_at": "2026-12-21T21:20:27.650305"
+      "last_seen_at": "2026-12-22T21:13:50.803093"
     },
     {
       "id": 1168577,
@@ -2773,14 +2826,14 @@
       ],
       "posted_at": "2026-11-24T09:05:31",
       "first_seen_at": "2026-11-24T20:29:03.677543",
-      "last_seen_at": "2026-12-21T19:05:18.683591"
+      "last_seen_at": "2026-12-22T19:05:26.485304"
     },
     {
       "id": 1171427,
       "title": "英语客服",
       "company": "广东南航电子商务有限公司",
       "brand": "广东南航电子商务",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2YwbFR15hySD3cv7HU1itLA1.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2832,14 +2885,14 @@
       "skills": [],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-25T19:42:32.049255",
-      "last_seen_at": "2026-12-21T20:36:47.653126"
+      "last_seen_at": "2026-12-22T20:40:22.909112"
     },
     {
       "id": 1168225,
       "title": "营销运营",
       "company": "中国新闻发展有限责任公司河南分公司",
       "brand": "中国新闻发展有限责任公司河南分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2897,334 +2950,6 @@
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:51:56.063462",
       "last_seen_at": "2026-12-11T15:19:42.407672"
-    },
-    {
-      "id": 1166027,
-      "title": "用户关系运营管培生（长沙）-2027校招",
-      "company": "途游游戏",
-      "brand": "途游游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mvOwlwflmg89bFT42JVbv.ico",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/tuyoogame/146219#/job/257a9b11-19e7-4506-b572-71578a9c0942",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "客服专员",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "用户关系运营管培生（长沙）-2027校招\n1.2027届应届毕业生，本科及以上学历，专业不限。",
-      "major_requirement": "2027届应届毕业生，本科及以上学历，专业不限。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "普通话标准",
-        "沟通表达",
-        "倾听理解",
-        "共情安抚",
-        "临场应变能力",
-        "Word",
-        "Excel",
-        "办公软件"
-      ],
-      "posted_at": "2026-11-23T16:07:57",
-      "first_seen_at": "2026-11-23T21:58:08.314947",
-      "last_seen_at": "2026-12-21T21:11:21.006508"
-    },
-    {
-      "id": 1166024,
-      "title": "用户关系运营管培生（长沙）-2027校招",
-      "company": "在线途游（北京）科技有限公司",
-      "brand": "途游游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mvOwlwflmg89bFT42JVbv.ico",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/tuyoogame/71965#/job/257a9b11-19e7-4506-b572-71578a9c0942",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "客服专员",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "用户关系运营管培生（长沙）-2027校招\n2027届应届毕业生，本科及以上学历，专业不限。",
-      "major_requirement": "2027届应届毕业生，本科及以上学历，专业不限。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "普通话标准",
-        "Word、Excel等办公软件"
-      ],
-      "posted_at": "2026-11-23T16:07:57",
-      "first_seen_at": "2026-11-23T21:57:59.492580",
-      "last_seen_at": "2026-12-21T21:09:32.796867"
-    },
-    {
-      "id": 1171436,
-      "title": "西班牙语客服",
-      "company": "广东南航电子商务有限公司",
-      "brand": "广东南航电子商务",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.csair.com#/hotJobDetail?id=MWOPI2JM000811758018&type=8",
-      "status": "open",
-      "cities": [
-        "大连"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "大连"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "客服专员",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届/2026届大专及以上学历未就业应届毕业生；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "西班牙语专业四级及以上"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-25T19:42:32.049255",
-      "last_seen_at": "2026-12-21T20:36:47.653126"
-    },
-    {
-      "id": 1171434,
-      "title": "法语客服",
-      "company": "广东南航电子商务有限公司",
-      "brand": "广东南航电子商务",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.csair.com#/hotJobDetail?id=MWOPH7Z3000776748099&type=8",
-      "status": "open",
-      "cities": [
-        "大连"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "大连"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "客服专员",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届/2026届大专及以上学历未就业应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "法语专业四级",
-        "口语流畅"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-25T19:42:32.049255",
-      "last_seen_at": "2026-12-21T20:36:47.653126"
-    },
-    {
-      "id": 1171432,
-      "title": "俄语客服",
-      "company": "广东南航电子商务有限公司",
-      "brand": "广东南航电子商务",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.csair.com#/hotJobDetail?id=MWOPG0G1000957543469&type=8",
-      "status": "open",
-      "cities": [
-        "大连"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "大连"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "客服专员",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届/2026届大专及以上学历未就业应届毕业生；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "俄语专业四级"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-25T19:42:32.049255",
-      "last_seen_at": "2026-12-21T20:36:47.653126"
-    },
-    {
-      "id": 1162649,
-      "title": "客服/热线咨询",
-      "company": "江西鼎乐科技有限公司",
-      "brand": "江西鼎乐科技",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228256604603026590",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "售后客服",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "专业相关",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 3000,
-      "salary_max": 4000,
-      "skills": [],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
     }
   ]
 }
