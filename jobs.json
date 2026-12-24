@@ -1,7 +1,245 @@
 {
-  "updated": "2026-12-23",
-  "from": "2026-11-24",
+  "updated": "2026-12-24",
+  "from": "2026-11-25",
   "jobs": [
+    {
+      "id": 1222576,
+      "title": "电商运营(J14449)",
+      "company": "北京北汽鹏龙汽车服务贸易股份有限公司",
+      "brand": "北京北汽鹏龙汽车服务贸易",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=36c1f68c-11ff-4c05-8351-58eed0e53bc4",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "客服/运营",
+      "subcategory": "运营",
+      "category_l3": "跨境电商运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "市场营销",
+        "电子商务"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，国际贸易、电子商务、市场营销、汽车工程、外语类等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "跨境电商平台运营基础",
+        "亚马逊、eBay、Temu、OZON、Shopee 等平台规则",
+        "Listing 制作",
+        "站内广告投放基本逻辑",
+        "数据敏感度",
+        "逻辑分析能力",
+        "英语读写能力",
+        "Excel",
+        "跨境电商 ERP"
+      ],
+      "posted_at": "2026-12-23T12:11:12",
+      "first_seen_at": "2026-12-23T20:26:39.444094",
+      "last_seen_at": "2026-12-23T20:27:34.808961"
+    },
+    {
+      "id": 1222577,
+      "title": "海外零售运营岗(J14577)",
+      "company": "北京北汽鹏龙汽车服务贸易股份有限公司",
+      "brand": "北京北汽鹏龙汽车服务贸易",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=d7f130ae-6c58-41bf-9ff1-5ac2644b5b67",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "客服/运营",
+      "subcategory": "运营",
+      "category_l3": "线下拓展运营",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "零售业务核心模块",
+        "策略性思维能力",
+        "跨部门沟通能力",
+        "问题解决与协调能力",
+        "英语听说读写流利"
+      ],
+      "posted_at": "2026-12-23T12:08:41",
+      "first_seen_at": "2026-12-23T20:26:39.444094",
+      "last_seen_at": "2026-12-23T20:27:44.147440"
+    },
+    {
+      "id": 1221714,
+      "title": "京东运营校招生",
+      "company": "吉家宠物",
+      "brand": "吉家宠物",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign"
+      ],
+      "url": "https://jijiapets.jobs.feishu.cn/campus/position/7722414378373810473/detail",
+      "status": "open",
+      "cities": [
+        "徐州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "徐州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "客服/运营",
+      "subcategory": "运营",
+      "category_l3": "京东运营",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [],
+      "graduation_requirement": "京东运营校招生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "沟通能力",
+        "管理客户关系",
+        "处理客户咨询",
+        "市场趋势的洞察力"
+      ],
+      "posted_at": "2026-12-23T00:39:13.567000",
+      "first_seen_at": "2026-12-23T19:15:35.953253",
+      "last_seen_at": "2026-12-23T19:16:21.735552"
+    },
+    {
+      "id": 1222133,
+      "title": "【27届校招】亚太售后培训生",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7722375241754233126/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "客服/运营",
+      "subcategory": "客服",
+      "category_l3": "售后客服",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "车辆工程",
+        "汽车服务工程",
+        "能源动力类"
+      ],
+      "graduation_requirement": "【27届校招】亚太售后培训生\n2027 届校招生，车辆工程优先，机械、能源动力、汽车服务工程相关专业也可",
+      "major_requirement": "2027 届校招生，车辆工程优先，机械、能源动力、汽车服务工程相关专业也可",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "新能源汽车基础构造",
+        "基础故障分析思维",
+        "动手能力强",
+        "英语流利，可作为工作语言，能阅读英文维修资料",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-22T22:02:26.731000",
+      "first_seen_at": "2026-12-23T19:36:05.064193",
+      "last_seen_at": "2026-12-23T19:37:32.578657"
+    },
     {
       "id": 1220627,
       "title": "跨境电商运营",
@@ -53,7 +291,7 @@
       ],
       "posted_at": "2026-12-22T03:18:50",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-22T20:22:14.014145"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1217570,
@@ -104,7 +342,7 @@
       "skills": [],
       "posted_at": "2026-12-20T17:57:47.135000",
       "first_seen_at": "2026-12-21T19:18:33.505782",
-      "last_seen_at": "2026-12-22T19:16:29.961657"
+      "last_seen_at": "2026-12-23T19:18:27.477370"
     },
     {
       "id": 1215690,
@@ -146,7 +384,7 @@
       "skills": [],
       "posted_at": "2026-12-18T01:18:17",
       "first_seen_at": "2026-12-18T19:43:18.763803",
-      "last_seen_at": "2026-12-22T19:41:23.832591"
+      "last_seen_at": "2026-12-23T19:41:34.809597"
     },
     {
       "id": 1215498,
@@ -198,7 +436,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:24:40.495434",
-      "last_seen_at": "2026-12-22T19:25:27.102153"
+      "last_seen_at": "2026-12-23T19:25:28.152270"
     },
     {
       "id": 1215415,
@@ -251,7 +489,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:22:16.118167",
-      "last_seen_at": "2026-12-22T19:22:15.872487"
+      "last_seen_at": "2026-12-23T19:22:25.921706"
     },
     {
       "id": 1214708,
@@ -302,7 +540,7 @@
       ],
       "posted_at": "2026-12-17T02:01:50",
       "first_seen_at": "2026-12-17T20:56:20.353850",
-      "last_seen_at": "2026-12-22T20:39:08.394436"
+      "last_seen_at": "2026-12-23T21:02:22.736918"
     },
     {
       "id": 1212226,
@@ -360,7 +598,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1210820,
@@ -416,7 +654,7 @@
       ],
       "posted_at": "2026-12-15T09:04:33",
       "first_seen_at": "2026-12-15T21:56:23.872716",
-      "last_seen_at": "2026-12-22T21:59:31.268885"
+      "last_seen_at": "2026-12-23T22:00:33.866152"
     },
     {
       "id": 1212140,
@@ -470,7 +708,7 @@
       ],
       "posted_at": "2026-12-14T22:45:22.590000",
       "first_seen_at": "2026-12-16T20:30:20.658194",
-      "last_seen_at": "2026-12-22T20:34:22.608258"
+      "last_seen_at": "2026-12-23T20:20:51.914232"
     },
     {
       "id": 1207305,
@@ -525,7 +763,7 @@
       ],
       "posted_at": "2026-12-14T06:23:20",
       "first_seen_at": "2026-12-14T20:12:28.252916",
-      "last_seen_at": "2026-12-22T20:07:53.136171"
+      "last_seen_at": "2026-12-23T20:03:36.771650"
     },
     {
       "id": 1208264,
@@ -577,7 +815,7 @@
       "skills": [],
       "posted_at": "2026-12-14T01:47:32",
       "first_seen_at": "2026-12-14T21:44:20.592141",
-      "last_seen_at": "2026-12-22T21:42:22.644368"
+      "last_seen_at": "2026-12-23T21:44:22.177900"
     },
     {
       "id": 1201854,
@@ -632,7 +870,7 @@
       ],
       "posted_at": "2026-12-10T12:46:47",
       "first_seen_at": "2026-12-10T19:24:55.612084",
-      "last_seen_at": "2026-12-22T19:18:46.935839"
+      "last_seen_at": "2026-12-23T19:16:10.912037"
     },
     {
       "id": 1201855,
@@ -686,7 +924,7 @@
       "skills": [],
       "posted_at": "2026-12-10T12:25:02",
       "first_seen_at": "2026-12-10T19:24:55.612084",
-      "last_seen_at": "2026-12-22T19:18:46.935839"
+      "last_seen_at": "2026-12-23T19:16:10.912037"
     },
     {
       "id": 1203273,
@@ -738,7 +976,7 @@
       ],
       "posted_at": "2026-12-10T09:02:26",
       "first_seen_at": "2026-12-11T05:31:54.721906",
-      "last_seen_at": "2026-12-22T21:13:50.803093"
+      "last_seen_at": "2026-12-23T21:09:55.051997"
     },
     {
       "id": 1202843,
@@ -819,7 +1057,7 @@
       ],
       "posted_at": "2026-12-10T06:16:49",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1202855,
@@ -864,7 +1102,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1201426,
@@ -920,7 +1158,7 @@
       ],
       "posted_at": "2026-12-09T05:42:06",
       "first_seen_at": "2026-12-09T22:08:02.172946",
-      "last_seen_at": "2026-12-22T21:18:38.498080"
+      "last_seen_at": "2026-12-23T21:12:23.389075"
     },
     {
       "id": 1201171,
@@ -975,7 +1213,7 @@
       ],
       "posted_at": "2026-12-09T01:33:29",
       "first_seen_at": "2026-12-09T21:32:07.613828",
-      "last_seen_at": "2026-12-22T21:10:48.353618"
+      "last_seen_at": "2026-12-23T21:18:48.003234"
     },
     {
       "id": 1195899,
@@ -1019,7 +1257,7 @@
       ],
       "posted_at": "2026-12-07T07:46:15",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1196670,
@@ -1071,7 +1309,7 @@
       ],
       "posted_at": "2026-12-07T00:46:27",
       "first_seen_at": "2026-12-08T19:18:05.309283",
-      "last_seen_at": "2026-12-22T21:10:48.353618"
+      "last_seen_at": "2026-12-23T21:18:48.003234"
     },
     {
       "id": 1193041,
@@ -1133,7 +1371,7 @@
       ],
       "posted_at": "2026-12-04T10:05:04",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-22T20:39:08.394436"
+      "last_seen_at": "2026-12-23T21:02:22.736918"
     },
     {
       "id": 1193716,
@@ -1192,7 +1430,7 @@
       ],
       "posted_at": "2026-12-04T08:59:06",
       "first_seen_at": "2026-12-04T22:10:44.981694",
-      "last_seen_at": "2026-12-22T22:36:34.060288"
+      "last_seen_at": "2026-12-23T22:36:30.808238"
     },
     {
       "id": 1191764,
@@ -1253,7 +1491,7 @@
       ],
       "posted_at": "2026-12-04T08:54:47",
       "first_seen_at": "2026-12-04T19:04:52.071698",
-      "last_seen_at": "2026-12-22T19:01:09.453067"
+      "last_seen_at": "2026-12-23T19:01:08.172137"
     },
     {
       "id": 1191765,
@@ -1314,7 +1552,7 @@
       ],
       "posted_at": "2026-12-04T08:46:34",
       "first_seen_at": "2026-12-04T19:04:52.071698",
-      "last_seen_at": "2026-12-22T19:01:09.453067"
+      "last_seen_at": "2026-12-23T19:01:08.172137"
     },
     {
       "id": 1189751,
@@ -1425,7 +1663,7 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-22T19:19:51.901227"
+      "last_seen_at": "2026-12-23T19:19:42.839832"
     },
     {
       "id": 1186551,
@@ -1487,7 +1725,7 @@
       ],
       "posted_at": "2026-12-03T04:14:52.959000",
       "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-22T19:36:20.769820"
+      "last_seen_at": "2026-12-23T19:36:26.509855"
     },
     {
       "id": 1197403,
@@ -1556,7 +1794,7 @@
       ],
       "posted_at": "2026-12-02T21:33:28.056000",
       "first_seen_at": "2026-12-08T19:50:51.993559",
-      "last_seen_at": "2026-12-22T19:36:20.769820"
+      "last_seen_at": "2026-12-23T19:36:26.509855"
     },
     {
       "id": 1197399,
@@ -1619,7 +1857,7 @@
       ],
       "posted_at": "2026-12-02T21:33:28.056000",
       "first_seen_at": "2026-12-08T19:50:36.416530",
-      "last_seen_at": "2026-12-22T19:35:59.953670"
+      "last_seen_at": "2026-12-23T19:36:05.064193"
     },
     {
       "id": 1185436,
@@ -1671,7 +1909,7 @@
       "skills": [],
       "posted_at": "2026-12-02T18:51:45.511000",
       "first_seen_at": "2026-12-03T16:24:11.896017",
-      "last_seen_at": "2026-12-22T19:16:24.713283"
+      "last_seen_at": "2026-12-23T19:18:22.625864"
     },
     {
       "id": 1187752,
@@ -1735,7 +1973,7 @@
       ],
       "posted_at": "2026-12-02T09:03:29",
       "first_seen_at": "2026-12-03T17:48:30.835322",
-      "last_seen_at": "2026-12-22T21:16:52.792659"
+      "last_seen_at": "2026-12-23T21:20:52.041735"
     },
     {
       "id": 1189713,
@@ -1780,129 +2018,6 @@
       "posted_at": "2026-12-02T07:30:03",
       "first_seen_at": "2026-12-03T18:20:13.752531",
       "last_seen_at": "2026-12-09T03:06:26.473402"
-    },
-    {
-      "id": 1186552,
-      "title": "【27届校招】亚太售后培训生",
-      "company": "小鹏汽车",
-      "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7714270255966882089/detail",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "售后客服",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "车辆工程",
-        "汽车服务工程",
-        "能源动力类"
-      ],
-      "graduation_requirement": "【27届校招】亚太售后培训生\n1. 2027 届校招生，车辆工程优先，机械、能源动力、汽车服务工程相关专业也可；",
-      "major_requirement": "2027 届校招生，车辆工程优先，机械、能源动力、汽车服务工程相关专业也可",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "新能源汽车基础构造",
-        "基础故障分析思维",
-        "英语流利，可作为工作语言",
-        "阅读英文维修资料"
-      ],
-      "posted_at": "2026-12-01T01:50:36.993000",
-      "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-22T19:36:20.769820"
-    },
-    {
-      "id": 1186541,
-      "title": "【27届校招】亚太售后培训生",
-      "company": "小鹏汽车",
-      "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7714270255966882089/detail",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "售后客服",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "车辆工程",
-        "汽车服务工程",
-        "能源动力类"
-      ],
-      "graduation_requirement": "【27届校招】亚太售后培训生\n2027 届校招生，车辆工程优先，机械、能源动力、汽车服务工程相关专业也可；",
-      "major_requirement": "2027 届校招生，车辆工程优先，机械、能源动力、汽车服务工程相关专业也可；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "新能源汽车基础构造",
-        "基础故障分析思维",
-        "英语流利"
-      ],
-      "posted_at": "2026-12-01T01:50:36.993000",
-      "first_seen_at": "2026-12-03T16:50:58.517172",
-      "last_seen_at": "2026-12-22T19:35:59.953670"
     },
     {
       "id": 1185808,
@@ -1959,7 +2074,67 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-22T19:19:51.901227"
+      "last_seen_at": "2026-12-23T19:19:42.839832"
+    },
+    {
+      "id": 1186554,
+      "title": "【27届校招】海外精品运营培训生",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7714178876301805843/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "客服/运营",
+      "subcategory": "运营",
+      "category_l3": "品类运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "市场营销",
+        "供应链管理"
+      ],
+      "graduation_requirement": "【27届校招】海外精品运营培训生\n身份口径：2027 届本科及以上应届毕业生",
+      "major_requirement": "专业背景：市场营销、国际贸易、供应链管理类专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语可作为工作语言",
+        "Excel",
+        "数据统计与透视分析",
+        "国际贸易基本流程（报价方式、贸易术语、报关与海运节点、单证种类）"
+      ],
+      "posted_at": "2026-11-30T19:58:22.114000",
+      "first_seen_at": "2026-12-03T16:51:23.930747",
+      "last_seen_at": "2026-12-23T19:36:26.509855"
     },
     {
       "id": 1187188,
@@ -2016,7 +2191,7 @@
       ],
       "posted_at": "2026-11-30T17:45:55",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-22T19:46:44.663165"
+      "last_seen_at": "2026-12-23T19:46:23.093935"
     },
     {
       "id": 1187190,
@@ -2079,7 +2254,7 @@
       ],
       "posted_at": "2026-11-30T17:45:50",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-22T19:46:44.663165"
+      "last_seen_at": "2026-12-23T19:46:23.093935"
     },
     {
       "id": 1178903,
@@ -2132,7 +2307,7 @@
       ],
       "posted_at": "2026-11-27T16:44:58",
       "first_seen_at": "2026-11-27T22:00:11.235972",
-      "last_seen_at": "2026-12-22T21:10:48.353618"
+      "last_seen_at": "2026-12-23T21:18:48.003234"
     },
     {
       "id": 1201101,
@@ -2190,7 +2365,7 @@
       ],
       "posted_at": "2026-11-27T01:27:56",
       "first_seen_at": "2026-12-09T21:24:57.568133",
-      "last_seen_at": "2026-12-22T20:38:41.937318"
+      "last_seen_at": "2026-12-23T20:35:15.652549"
     },
     {
       "id": 1173729,
@@ -2241,7 +2416,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1171369,
@@ -2291,7 +2466,7 @@
       ],
       "posted_at": "2026-11-25T14:25:54",
       "first_seen_at": "2026-11-25T19:37:22.906413",
-      "last_seen_at": "2026-12-22T21:08:28.709759"
+      "last_seen_at": "2026-12-23T20:30:52.252859"
     },
     {
       "id": 1173013,
@@ -2348,7 +2523,7 @@
       ],
       "posted_at": "2026-11-25T13:44:08",
       "first_seen_at": "2026-11-25T21:37:27.121513",
-      "last_seen_at": "2026-12-22T20:28:35.991552"
+      "last_seen_at": "2026-12-23T20:20:35.484740"
     },
     {
       "id": 1172158,
@@ -2406,7 +2581,7 @@
       ],
       "posted_at": "2026-11-25T11:11:11",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-22T19:19:51.901227"
+      "last_seen_at": "2026-12-23T19:19:42.839832"
     },
     {
       "id": 1170377,
@@ -2459,497 +2634,7 @@
       "skills": [],
       "posted_at": "2026-11-25T03:09:12",
       "first_seen_at": "2026-11-25T19:02:54.888945",
-      "last_seen_at": "2026-12-22T20:27:18.934545"
-    },
-    {
-      "id": 1169546,
-      "title": "【英才2027】业务运营（蓝莓骑行）-两轮出行事业部-上海(J21907)",
-      "company": "哈啰出行",
-      "brand": "哈啰出行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4hY7KR3WY5zN2puzaP4dng8n.webp",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://hellobike.zhiye.com/campus/detail?jobAdId=1e771176-6b65-4ce6-b4f5-d2c7602ddb97",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "国内电商运营",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "【英才2027】业务运营（蓝莓骑行）-两轮出行事业部-上海(J21907)\n27届毕业，本科及以上学历",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel",
-        "AI 工具",
-        "数据整理",
-        "指标统计",
-        "简单分析"
-      ],
-      "posted_at": "2026-11-24T17:52:49",
-      "first_seen_at": "2026-11-24T22:24:58.991303",
-      "last_seen_at": "2026-12-22T21:28:31.944791"
-    },
-    {
-      "id": 1169547,
-      "title": "【英才2027】运营管培生-两轮出行事业部-贵阳(J21906)",
-      "company": "哈啰出行",
-      "brand": "哈啰出行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4hY7KR3WY5zN2puzaP4dng8n.webp",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://hellobike.zhiye.com/campus/detail?jobAdId=378cf627-5956-4212-b94f-894d817ed418",
-      "status": "open",
-      "cities": [
-        "贵阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "贵州",
-          "city": "贵阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "线下拓展运营",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "【英才2027】运营管培生-两轮出行事业部-贵阳(J21906)\n1、27届本科及以上学历， 专业不限，有校园创业/实习/兼职/团学干部经验优先。",
-      "major_requirement": "专业不限",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T17:46:34",
-      "first_seen_at": "2026-11-24T22:24:58.991303",
-      "last_seen_at": "2026-12-22T21:28:31.944791"
-    },
-    {
-      "id": 1169551,
-      "title": "【英才2027】运营管培生-两轮出行事业部-南昌(J21902)",
-      "company": "哈啰出行",
-      "brand": "哈啰出行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4hY7KR3WY5zN2puzaP4dng8n.webp",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://hellobike.zhiye.com/campus/detail?jobAdId=a6d1c252-5a8f-4e45-9cfb-b3770232a890",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "线下拓展运营",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "【英才2027】运营管培生-两轮出行事业部-南昌(J21902)\n27届本科及以上学历， 专业不限，有校园创业/实习/兼职/团学干部经验优先。",
-      "major_requirement": "27届本科及以上学历， 专业不限，有校园创业/实习/兼职/团学干部经验优先。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T17:38:08",
-      "first_seen_at": "2026-11-24T22:24:58.991303",
-      "last_seen_at": "2026-12-22T21:28:31.944791"
-    },
-    {
-      "id": 1169552,
-      "title": "【英才2027】运营管培生-两轮出行事业部-石家庄(J21901)",
-      "company": "哈啰出行",
-      "brand": "哈啰出行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4hY7KR3WY5zN2puzaP4dng8n.webp",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://hellobike.zhiye.com/campus/detail?jobAdId=a2ccb966-f4e7-4f5b-a14d-31974a493602",
-      "status": "open",
-      "cities": [
-        "石家庄"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "石家庄"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "线下拓展运营",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "【英才2027】运营管培生-两轮出行事业部-石家庄(J21901)\n27届本科及以上学历， 专业不限，有校园创业/实习/兼职/团学干部经验优先。",
-      "major_requirement": "专业不限",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T17:29:14",
-      "first_seen_at": "2026-11-24T22:24:58.991303",
-      "last_seen_at": "2026-12-22T21:28:31.944791"
-    },
-    {
-      "id": 1169556,
-      "title": "【英才2027】运营管培生-两轮出行事业部-天津(J21897)",
-      "company": "哈啰出行",
-      "brand": "哈啰出行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4hY7KR3WY5zN2puzaP4dng8n.webp",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://hellobike.zhiye.com/campus/detail?jobAdId=5a47fe97-bcc4-41f4-9a93-c5a3b21aad25",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "线下拓展运营",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "【英才2027】运营管培生-两轮出行事业部-天津(J21897)\n27届本科及以上学历， 专业不限，有校园创业/实习/兼职/团学干部经验优先。",
-      "major_requirement": "27届本科及以上学历， 专业不限，有校园创业/实习/兼职/团学干部经验优先。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T17:19:59",
-      "first_seen_at": "2026-11-24T22:24:58.991303",
-      "last_seen_at": "2026-12-22T21:28:31.944791"
-    },
-    {
-      "id": 1203274,
-      "title": "亚马逊运营助理（派遣）",
-      "company": "百融智能",
-      "brand": "百融智能",
-      "company_logo_url": "https://www.brgroup.com/favicon.ico",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/100credit/92460#/job/db025ba7-57b6-4b73-90de-3a012e3d581b",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "亚马逊运营",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "接受优秀应届生或具有相关实习经历的候选人。",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英文阅读和基础书面表达能力",
-        "亚马逊商品、广告、促销及 FBA 的基本逻辑",
-        "Excel 或 Google Sheets",
-        "数据清洗",
-        "常用公式",
-        "透视分析",
-        "AI 工具"
-      ],
-      "posted_at": "2026-11-24T10:00:20",
-      "first_seen_at": "2026-12-11T05:31:54.721906",
-      "last_seen_at": "2026-12-22T21:13:50.803093"
-    },
-    {
-      "id": 1168577,
-      "title": "电商运营管培生-日语",
-      "company": "TCL智家",
-      "brand": "TCL",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/P88d24tQ2SZ1H73VK4fcdqz.svg",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://sc.hotjob.cn/wt/TCL/web/index?brandCode=1&recruitType=1#postId=741102",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "跨境电商运营",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "日语",
-        "市场营销",
-        "电子商务"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科以上学历，日语专业或市场营销或电子商务专业，日语听说读写流利；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "日语听说读写流利"
-      ],
-      "posted_at": "2026-11-24T09:05:31",
-      "first_seen_at": "2026-11-24T20:29:03.677543",
-      "last_seen_at": "2026-12-22T19:05:26.485304"
-    },
-    {
-      "id": 1171427,
-      "title": "英语客服",
-      "company": "广东南航电子商务有限公司",
-      "brand": "广东南航电子商务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2YwbFR15hySD3cv7HU1itLA1.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.csair.com#/hotJobDetail?id=MWUFC2DA001874051379&type=8",
-      "status": "open",
-      "cities": [
-        "广州",
-        "大连"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        },
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "大连"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "客服专员",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届/2026届大专及以上学历未就业应届毕业生；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-25T19:42:32.049255",
-      "last_seen_at": "2026-12-22T20:40:22.909112"
-    },
-    {
-      "id": 1168225,
-      "title": "营销运营",
-      "company": "中国新闻发展有限责任公司河南分公司",
-      "brand": "中国新闻发展有限责任公司河南分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=45f1d158-a6a2-4a9a-8a4d-bbb9d93553dc",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "经济学",
-        "法学",
-        "中国语言文学类",
-        "新闻传播学类",
-        "管理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "哲学（01）经济学（02）法学（0301）\n中国语言文学（0501）\n新闻传播学（0503）\n工商管理学（1202）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "新媒体业态",
-        "视频制作",
-        "账号运营",
-        "品牌推广",
-        "电商运营",
-        "大学英语六级425分以上",
-        "雅思6分以上",
-        "托福85分以上"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:51:56.063462",
-      "last_seen_at": "2026-12-11T15:19:42.407672"
+      "last_seen_at": "2026-12-23T20:51:02.061298"
     }
   ]
 }
