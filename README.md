@@ -1,8 +1,8 @@
 # 2027 运营客服校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），兼顾 2026 届春招补录与 2027 届校招，共 **44** 个，每天自动更新。
+最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），兼顾 2026 届春招补录与 2027 届校招，共 **42** 个，每天自动更新。
 
-最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>44</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_campus">锦鲤求职 · 运营客服校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>42</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_campus">锦鲤求职 · 运营客服校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_campus">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [客服](#客服)（27）
-- [运营](#运营)（17）
+- [客服](#客服)（26）
+- [运营](#运营)（16）
 
 ## 客服
 
@@ -63,7 +63,6 @@
 | **飞速创新** | **[国际贸易培训生（法语）(J12220)](https://jinliqiuzhi.com/jobs/1187752.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 武汉 | 2026-12-02 | — |
 | **好未来集团** | **[1对1班主任](https://jinliqiuzhi.com/jobs/1189713.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | — | 2026-12-02 | — |
 | **中青博联整合营销顾问** | **[【2027校招】会展客户专员-上海](https://jinliqiuzhi.com/jobs/1185808.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 上海 | 2026-12-01 | — |
-| **泰康** | **[之家-通园-综合经营【2027届】(J90982)](https://jinliqiuzhi.com/jobs/1178903.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 南通 | 2026-11-28 | — |
 
 ## 运营
 
@@ -85,7 +84,6 @@
 | **小鹏汽车** | **[【27届校招】海外精品运营培训生](https://jinliqiuzhi.com/jobs/1186554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | 广州 | 2026-12-01 | — |
 | **阿里巴巴** | **[盒马星管培生（线上运营方向）](https://jinliqiuzhi.com/jobs/1187188.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-01 | — |
 | ↳ | **[盒马星管培生（品类营销方向）](https://jinliqiuzhi.com/jobs/1187190.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-01 | — |
-| **思特奇** | **[本科-电商平台运营-00161070](https://jinliqiuzhi.com/jobs/1201101.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-11-27 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
