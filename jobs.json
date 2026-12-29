@@ -1,7 +1,122 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
+    {
+      "id": 1228950,
+      "title": "人保寿险-湖南分公司-益阳中心支公司-客户服务中心客户服务岗（柜面）-2027届校招(J81199)",
+      "company": "人保寿险湖南分公司益阳中心支公司",
+      "brand": "人保寿险湖南分公司益阳中心支公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=65f1fd20-b01a-499c-b4d2-dbe31f90e90c",
+      "status": "open",
+      "cities": [
+        "益阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "益阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "客服/运营",
+      "subcategory": "客服",
+      "category_l3": "客服专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "保险学",
+        "管理学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "人保寿险-湖南分公司-益阳中心支公司-客户服务中心客户服务岗（柜面）-2027届校招(J81199)",
+      "major_requirement": "管理、经济、保险等专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件"
+      ],
+      "posted_at": "2026-12-28T08:07:09",
+      "first_seen_at": "2026-12-28T21:44:21.905557",
+      "last_seen_at": "2026-12-28T21:45:20.253662"
+    },
+    {
+      "id": 1228693,
+      "title": "2027届校园招聘-海口-大健康运营部-投诉管理岗",
+      "company": "泰康人寿保险有限责任公司海南分公司",
+      "brand": "泰康人寿保险有限责任公司海南分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233433392505424609",
+      "status": "open",
+      "cities": [
+        "海口"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "海口"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "客服/运营",
+      "subcategory": "客服",
+      "category_l3": "客服经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届校园招聘-海口-大健康运营部-投诉管理岗",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4000,
+      "salary_max": 8000,
+      "skills": [
+        "投诉业务数据分析",
+        "闭环管理与溯源改善机制",
+        "差异化管控措施",
+        "风险管控",
+        "内审",
+        "自查自检",
+        "抽查抽访"
+      ],
+      "posted_at": "2026-12-27T16:00:00",
+      "first_seen_at": "2026-12-28T20:58:36.149212",
+      "last_seen_at": "2026-12-28T21:08:18.919650"
+    },
     {
       "id": 1225596,
       "title": "中小商家运营（自助中心） - 抖音电商",
@@ -70,7 +185,7 @@
       ],
       "posted_at": "2026-12-25T00:54:01.210000",
       "first_seen_at": "2026-12-25T19:16:40.539493",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T19:14:50.893718"
     },
     {
       "id": 1225384,
@@ -118,14 +233,14 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:06:00.492788",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1222576,
       "title": "电商运营(J14449)",
       "company": "北京北汽鹏龙汽车服务贸易股份有限公司",
       "brand": "北京北汽鹏龙汽车服务贸易",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Jr0El3CSWmt2yMZO31BPDKY.png",
       "company_tags": [
         "soe",
         "listed"
@@ -181,14 +296,14 @@
       ],
       "posted_at": "2026-12-23T12:11:12",
       "first_seen_at": "2026-12-23T20:26:39.444094",
-      "last_seen_at": "2026-12-27T19:45:16.089811"
+      "last_seen_at": "2026-12-28T20:15:17.327634"
     },
     {
       "id": 1222577,
       "title": "海外零售运营岗(J14577)",
       "company": "北京北汽鹏龙汽车服务贸易股份有限公司",
       "brand": "北京北汽鹏龙汽车服务贸易",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Jr0El3CSWmt2yMZO31BPDKY.png",
       "company_tags": [
         "soe",
         "listed"
@@ -237,7 +352,7 @@
       ],
       "posted_at": "2026-12-23T12:08:41",
       "first_seen_at": "2026-12-23T20:26:39.444094",
-      "last_seen_at": "2026-12-27T19:45:16.089811"
+      "last_seen_at": "2026-12-28T20:15:17.327634"
     },
     {
       "id": 1221714,
@@ -293,7 +408,7 @@
       ],
       "posted_at": "2026-12-23T00:39:13.567000",
       "first_seen_at": "2026-12-23T19:15:35.953253",
-      "last_seen_at": "2026-12-27T19:17:27.464548"
+      "last_seen_at": "2026-12-28T19:15:30.008164"
     },
     {
       "id": 1222133,
@@ -356,7 +471,7 @@
       ],
       "posted_at": "2026-12-22T22:02:26.731000",
       "first_seen_at": "2026-12-23T19:36:05.064193",
-      "last_seen_at": "2026-12-27T19:37:47.345160"
+      "last_seen_at": "2026-12-28T19:36:09.648258"
     },
     {
       "id": 1220627,
@@ -409,14 +524,14 @@
       ],
       "posted_at": "2026-12-22T03:18:50",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1217570,
       "title": "2027届储备区域经理管培生(base西安)",
       "company": "乐刻运动",
       "brand": "乐刻运动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/UBQns39nXzo1fv6Ia25p5k0.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VGZ9Y1Tn3zp2bgjin2sLSVd.png",
       "company_tags": [
         "unicorn"
       ],
@@ -460,7 +575,7 @@
       "skills": [],
       "posted_at": "2026-12-20T17:57:47.135000",
       "first_seen_at": "2026-12-21T19:18:33.505782",
-      "last_seen_at": "2026-12-27T19:21:19.041209"
+      "last_seen_at": "2026-12-28T19:18:44.326294"
     },
     {
       "id": 1215690,
@@ -502,7 +617,7 @@
       "skills": [],
       "posted_at": "2026-12-18T01:18:17",
       "first_seen_at": "2026-12-18T19:43:18.763803",
-      "last_seen_at": "2026-12-27T20:28:20.783090"
+      "last_seen_at": "2026-12-28T19:45:22.423094"
     },
     {
       "id": 1215498,
@@ -554,7 +669,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:24:40.495434",
-      "last_seen_at": "2026-12-27T19:27:16.962358"
+      "last_seen_at": "2026-12-28T19:27:27.601543"
     },
     {
       "id": 1215415,
@@ -607,58 +722,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:22:16.118167",
-      "last_seen_at": "2026-12-27T19:24:01.698157"
-    },
-    {
-      "id": 1214708,
-      "title": "0271EV-网格座席",
-      "company": "平安集团",
-      "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://campus.pingan.com/positionDetail?positionId=9ee28816ebd0365cbb27b3d6501a9470",
-      "status": "open",
-      "cities": [
-        "西安"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "客服专员",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "普通话标准"
-      ],
-      "posted_at": "2026-12-17T02:01:50",
-      "first_seen_at": "2026-12-17T20:56:20.353850",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T19:24:19.746168"
     },
     {
       "id": 1212226,
@@ -716,7 +780,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1210820,
@@ -772,7 +836,7 @@
       ],
       "posted_at": "2026-12-15T09:04:33",
       "first_seen_at": "2026-12-15T21:56:23.872716",
-      "last_seen_at": "2026-12-27T21:56:20.900692"
+      "last_seen_at": "2026-12-28T22:04:38.370864"
     },
     {
       "id": 1212140,
@@ -826,7 +890,7 @@
       ],
       "posted_at": "2026-12-14T22:45:22.590000",
       "first_seen_at": "2026-12-16T20:30:20.658194",
-      "last_seen_at": "2026-12-27T20:32:24.347898"
+      "last_seen_at": "2026-12-28T20:34:22.354585"
     },
     {
       "id": 1207305,
@@ -881,14 +945,14 @@
       ],
       "posted_at": "2026-12-14T06:23:20",
       "first_seen_at": "2026-12-14T20:12:28.252916",
-      "last_seen_at": "2026-12-27T21:11:14.921436"
+      "last_seen_at": "2026-12-28T20:04:52.974018"
     },
     {
       "id": 1208264,
       "title": "人保寿险-安徽省分公司-省本部消保部-回访管理岗/双录质检管理岗-2027届校招(J81093)",
       "company": "人保寿险安徽省分公司",
       "brand": "人保寿险安徽省分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -933,7 +997,7 @@
       "skills": [],
       "posted_at": "2026-12-14T01:47:32",
       "first_seen_at": "2026-12-14T21:44:20.592141",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1201854,
@@ -988,7 +1052,7 @@
       ],
       "posted_at": "2026-12-10T12:46:47",
       "first_seen_at": "2026-12-10T19:24:55.612084",
-      "last_seen_at": "2026-12-27T19:16:22.194375"
+      "last_seen_at": "2026-12-28T19:12:35.582065"
     },
     {
       "id": 1201855,
@@ -1042,14 +1106,14 @@
       "skills": [],
       "posted_at": "2026-12-10T12:25:02",
       "first_seen_at": "2026-12-10T19:24:55.612084",
-      "last_seen_at": "2026-12-27T19:16:22.194375"
+      "last_seen_at": "2026-12-28T19:12:35.582065"
     },
     {
       "id": 1203273,
       "title": "亚马逊运营助理（派遣）",
       "company": "百融智能",
       "brand": "百融智能",
-      "company_logo_url": "https://www.brgroup.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/22SUCe2mj0C41g0qc91jXYNa.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1094,7 +1158,7 @@
       ],
       "posted_at": "2026-12-10T09:02:26",
       "first_seen_at": "2026-12-11T05:31:54.721906",
-      "last_seen_at": "2026-12-28T00:04:16.585494"
+      "last_seen_at": "2026-12-28T21:16:39.420676"
     },
     {
       "id": 1202843,
@@ -1175,7 +1239,7 @@
       ],
       "posted_at": "2026-12-10T06:16:49",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1202855,
@@ -1220,7 +1284,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1201426,
@@ -1276,7 +1340,7 @@
       ],
       "posted_at": "2026-12-09T05:42:06",
       "first_seen_at": "2026-12-09T22:08:02.172946",
-      "last_seen_at": "2026-12-28T00:06:55.087041"
+      "last_seen_at": "2026-12-28T21:23:29.484030"
     },
     {
       "id": 1201171,
@@ -1331,7 +1395,7 @@
       ],
       "posted_at": "2026-12-09T01:33:29",
       "first_seen_at": "2026-12-09T21:32:07.613828",
-      "last_seen_at": "2026-12-27T20:48:37.324911"
+      "last_seen_at": "2026-12-28T21:16:39.017080"
     },
     {
       "id": 1195899,
@@ -1375,7 +1439,7 @@
       ],
       "posted_at": "2026-12-07T07:46:15",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1196670,
@@ -1427,7 +1491,7 @@
       ],
       "posted_at": "2026-12-07T00:46:27",
       "first_seen_at": "2026-12-08T19:18:05.309283",
-      "last_seen_at": "2026-12-27T20:48:37.324911"
+      "last_seen_at": "2026-12-28T21:16:39.017080"
     },
     {
       "id": 1193041,
@@ -1489,7 +1553,7 @@
       ],
       "posted_at": "2026-12-04T10:05:04",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1193716,
@@ -1548,7 +1612,7 @@
       ],
       "posted_at": "2026-12-04T08:59:06",
       "first_seen_at": "2026-12-04T22:10:44.981694",
-      "last_seen_at": "2026-12-27T22:38:32.158615"
+      "last_seen_at": "2026-12-28T22:38:54.111323"
     },
     {
       "id": 1191764,
@@ -1609,7 +1673,7 @@
       ],
       "posted_at": "2026-12-04T08:54:47",
       "first_seen_at": "2026-12-04T19:04:52.071698",
-      "last_seen_at": "2026-12-27T19:01:04.084454"
+      "last_seen_at": "2026-12-28T19:01:07.890510"
     },
     {
       "id": 1191765,
@@ -1670,7 +1734,7 @@
       ],
       "posted_at": "2026-12-04T08:46:34",
       "first_seen_at": "2026-12-04T19:04:52.071698",
-      "last_seen_at": "2026-12-27T19:01:04.084454"
+      "last_seen_at": "2026-12-28T19:01:07.890510"
     },
     {
       "id": 1189751,
@@ -1781,7 +1845,7 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1186551,
@@ -1843,7 +1907,7 @@
       ],
       "posted_at": "2026-12-03T04:14:52.959000",
       "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-27T19:38:07.612342"
+      "last_seen_at": "2026-12-28T19:36:33.337016"
     },
     {
       "id": 1197403,
@@ -1912,7 +1976,7 @@
       ],
       "posted_at": "2026-12-02T21:33:28.056000",
       "first_seen_at": "2026-12-08T19:50:51.993559",
-      "last_seen_at": "2026-12-27T19:38:07.612342"
+      "last_seen_at": "2026-12-28T19:36:33.337016"
     },
     {
       "id": 1197399,
@@ -1975,14 +2039,14 @@
       ],
       "posted_at": "2026-12-02T21:33:28.056000",
       "first_seen_at": "2026-12-08T19:50:36.416530",
-      "last_seen_at": "2026-12-27T19:37:47.345160"
+      "last_seen_at": "2026-12-28T19:36:09.648258"
     },
     {
       "id": 1185436,
       "title": "商家客服-26/27",
       "company": "乐刻运动",
       "brand": "乐刻运动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/UBQns39nXzo1fv6Ia25p5k0.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VGZ9Y1Tn3zp2bgjin2sLSVd.png",
       "company_tags": [
         "unicorn"
       ],
@@ -2027,7 +2091,7 @@
       "skills": [],
       "posted_at": "2026-12-02T18:51:45.511000",
       "first_seen_at": "2026-12-03T16:24:11.896017",
-      "last_seen_at": "2026-12-27T19:21:14.032036"
+      "last_seen_at": "2026-12-28T19:18:39.301065"
     },
     {
       "id": 1187752,
@@ -2091,7 +2155,7 @@
       ],
       "posted_at": "2026-12-02T09:03:29",
       "first_seen_at": "2026-12-03T17:48:30.835322",
-      "last_seen_at": "2026-12-27T20:50:58.635705"
+      "last_seen_at": "2026-12-28T21:19:00.678619"
     },
     {
       "id": 1189713,
@@ -2192,7 +2256,7 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1186554,
@@ -2252,7 +2316,7 @@
       ],
       "posted_at": "2026-11-30T19:58:22.114000",
       "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-27T19:38:07.612342"
+      "last_seen_at": "2026-12-28T19:36:33.337016"
     },
     {
       "id": 1187188,
@@ -2309,7 +2373,7 @@
       ],
       "posted_at": "2026-11-30T17:45:55",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-27T19:13:17.328710"
+      "last_seen_at": "2026-12-28T19:52:59.691295"
     },
     {
       "id": 1187190,
@@ -2372,7 +2436,7 @@
       ],
       "posted_at": "2026-11-30T17:45:50",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-27T19:13:17.328710"
+      "last_seen_at": "2026-12-28T19:52:59.691295"
     }
   ]
 }
