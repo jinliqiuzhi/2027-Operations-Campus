@@ -1,8 +1,8 @@
 # 2027 运营客服校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），兼顾 2026 届春招补录与 2027 届校招，共 **41** 个，每天自动更新。
+最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），兼顾 2026 届春招补录与 2027 届校招，共 **37** 个，每天自动更新。
 
-最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>41</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_campus">锦鲤求职 · 运营客服校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>37</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_campus">锦鲤求职 · 运营客服校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_campus">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [客服](#客服)（27）
-- [运营](#运营)（14）
+- [客服](#客服)（22）
+- [运营](#运营)（15）
 
 ## 客服
 
@@ -59,11 +59,6 @@
 | **好未来集团** | **[厚读-基地客服专员](https://jinliqiuzhi.com/jobs/1189751.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 西安 | 2026-12-03 | — |
 | **中国旅游集团** | **[客户服务专业岗](https://jinliqiuzhi.com/jobs/1185644.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 乌鲁木齐 | 2026-12-03 | — |
 | **小鹏汽车** | **[【27届校招】海外售后技术培训生](https://jinliqiuzhi.com/jobs/1186551.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 广州 | 2026-12-03 | — |
-| ↳ | **[【27届校招】海外投诉舆情管理培训生](https://jinliqiuzhi.com/jobs/1197403.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 广州 | 2026-12-03 | — |
-| ↳ | **[【27届校招】海外投诉舆情管理培训生](https://jinliqiuzhi.com/jobs/1197399.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 广州 | 2026-12-03 | — |
-| **乐刻运动** | **[商家客服-26/27](https://jinliqiuzhi.com/jobs/1185436.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 杭州 | 2026-12-03 | — |
-| **飞速创新** | **[国际贸易培训生（法语）(J12220)](https://jinliqiuzhi.com/jobs/1187752.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 武汉 | 2026-12-02 | — |
-| **好未来集团** | **[1对1班主任](https://jinliqiuzhi.com/jobs/1189713.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | — | 2026-12-02 | — |
 
 ## 运营
 
@@ -75,6 +70,7 @@
 | ↳ | **[海外零售运营岗(J14577)](https://jinliqiuzhi.com/jobs/1222577.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-23 | — |
 | **吉家宠物** | **[京东运营校招生](https://jinliqiuzhi.com/jobs/1221714.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | 徐州 | 2026-12-23 | — |
 | **浙江丝棠科技集团** | **[跨境电商运营](https://jinliqiuzhi.com/jobs/1220627.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | 绍兴 | 2026-12-22 | — |
+| **万兴科技** | **[网站运营专员](https://jinliqiuzhi.com/jobs/1219450.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | 深圳、长沙 | 2026-12-21 | — |
 | **乐刻运动** | **[2027届储备区域经理管培生(base西安)](https://jinliqiuzhi.com/jobs/1217570.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | 西安 | 2026-12-21 | — |
 | **乐禾食品集团** | **[管培生-商城运营岗](https://jinliqiuzhi.com/jobs/1210820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | 广州 | 2026-12-15 | — |
 | **百融智能** | **[亚马逊运营助理（派遣）](https://jinliqiuzhi.com/jobs/1203273.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5)** | — | 2026-12-10 | — |
