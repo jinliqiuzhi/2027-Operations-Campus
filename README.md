@@ -1,8 +1,8 @@
 # 2027 运营客服校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），兼顾 2026 届春招补录与 2027 届校招，共 **37** 个，每天自动更新。
+最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），兼顾 2026 届春招补录与 2027 届校招，共 **34** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>37</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_campus">锦鲤求职 · 运营客服校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>34</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_campus">锦鲤求职 · 运营客服校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_campus">
@@ -30,7 +30,7 @@
 
 ## 目录
 
-- [客服](#客服)（22）
+- [客服](#客服)（19）
 - [运营](#运营)（15）
 
 ## 客服
@@ -56,9 +56,6 @@
 | **泰康** | **[养老-河南-投诉岗(J91136)](https://jinliqiuzhi.com/jobs/1196670.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 郑州 | 2026-12-07 | — |
 | **中国平安** | **[服务督导岗](https://jinliqiuzhi.com/jobs/1193041.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 深圳 | 2026-12-04 | — |
 | **环世物流集团** | **[履约客服(J11030)](https://jinliqiuzhi.com/jobs/1193716.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 上海 | 2026-12-04 | — |
-| **好未来集团** | **[厚读-基地客服专员](https://jinliqiuzhi.com/jobs/1189751.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 西安 | 2026-12-03 | — |
-| **中国旅游集团** | **[客户服务专业岗](https://jinliqiuzhi.com/jobs/1185644.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 乌鲁木齐 | 2026-12-03 | — |
-| **小鹏汽车** | **[【27届校招】海外售后技术培训生](https://jinliqiuzhi.com/jobs/1186551.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D)** | 广州 | 2026-12-03 | — |
 
 ## 运营
 
